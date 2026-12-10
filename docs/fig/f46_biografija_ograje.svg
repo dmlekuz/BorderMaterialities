@@ -26,42 +26,42 @@ z
    <g id="line2d_1">
     <path d="M 17.017714 48.4992 
 L 106.138286 48.4992 
-" clip-path="url(#p291a997b47)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
+" clip-path="url(#p6dd5651682)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
    </g>
    <g id="line2d_2">
     <path d="M 120.646286 48.4992 
 L 209.766857 48.4992 
-" clip-path="url(#p291a997b47)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
+" clip-path="url(#p6dd5651682)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
    </g>
    <g id="line2d_3">
     <path d="M 224.274857 48.4992 
 L 313.395429 48.4992 
-" clip-path="url(#p291a997b47)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
+" clip-path="url(#p6dd5651682)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
    </g>
    <g id="line2d_4">
     <path d="M 327.903429 48.4992 
 L 417.024 48.4992 
-" clip-path="url(#p291a997b47)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
+" clip-path="url(#p6dd5651682)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
    </g>
    <g id="line2d_5">
     <path d="M 431.532 48.4992 
 L 520.652571 48.4992 
-" clip-path="url(#p291a997b47)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
+" clip-path="url(#p6dd5651682)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
    </g>
    <g id="line2d_6">
     <path d="M 535.160571 48.4992 
 L 624.281143 48.4992 
-" clip-path="url(#p291a997b47)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
+" clip-path="url(#p6dd5651682)" style="fill: none; stroke: #782d28; stroke-width: 3"/>
    </g>
    <g id="line2d_7">
     <path d="M 638.789143 48.4992 
 L 727.909714 48.4992 
-" clip-path="url(#p291a997b47)" style="fill: none; stroke: #8c877e; stroke-width: 3"/>
+" clip-path="url(#p6dd5651682)" style="fill: none; stroke: #8c877e; stroke-width: 3"/>
    </g>
    <g id="line2d_8">
     <path d="M 638.789143 48.4992 
 L 727.909714 48.4992 
-" clip-path="url(#p291a997b47)" style="fill: none; stroke-dasharray: 6,6; stroke-dashoffset: 0; stroke: #8c877e; stroke-width: 3"/>
+" clip-path="url(#p6dd5651682)" style="fill: none; stroke-dasharray: 6,6; stroke-dashoffset: 0; stroke: #8c877e; stroke-width: 3"/>
    </g>
    <g id="patch_2">
     <path d="M 110.212083 48.4992 
@@ -2472,7 +2472,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p291a997b47">
+  <clipPath id="p6dd5651682">
    <rect x="10.8" y="10.8" width="725.4" height="188.496"/>
   </clipPath>
  </defs>

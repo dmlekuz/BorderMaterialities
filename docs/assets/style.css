@@ -80,3 +80,5 @@ nav.chapnav{display:flex;justify-content:space-between;gap:1rem;border-top:1px s
 nav.chapnav span:last-child{text-align:right}
 ol.chapters{padding-left:1.4rem} ol.chapters li{margin:.35rem 0}
 @media (max-width:640px){figure.full{margin-left:0;margin-right:0} body.atlas main{font-size:16.5px}}
+
+body.atlas .kje{font-size:14px;color:var(--muted);margin:-.3rem 0 1rem}
