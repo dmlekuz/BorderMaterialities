@@ -1,0 +1,5 @@
+primer,pogoji,n_poti,forest,exposed,near_road_200,near_built_300
+Kostel,gibanje brez dodatnih omejitev,20,0.89,0.22,0.607,0.334
+Kostel,gibanje pod pogoji izogibanja zaznavi,20,0.979,0.02,0.411,0.139
+Čičarija,gibanje brez dodatnih omejitev,20,0.754,0.35,0.295,0.281
+Čičarija,gibanje pod pogoji izogibanja zaznavi,20,0.893,0.033,0.169,0.162
