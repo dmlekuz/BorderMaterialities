@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kako pokrajina posreduje učinke meje · Materialnost meje</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body class="atlas">
+<div class="banner"><b>Delovna verzija 10. 12. 2026. Pilotni atlas: kar so pokazali dva dneva dela z odprtimi spletnimi viri.</b> Stanje laboratorija: commit <code>1f42b88</code>. Vse ugotovitve so začasne.</div>
+<header><a class="site" href="index.html">Materialnost meje</a>
+<div class="levels"><a href="index.html" class="on">Branje</a> <a href="tehnicno/index.html">Tehnični del</a></div>
+<nav><a href="index.html">Uvod</a> <a href="nastanek.html" title="Kako nastane meja?">1</a> <a href="material.html" title="Iz česa je narejena meja?">2</a> <a href="pokrajina.html" title="Meja vstopi v pokrajino">3</a> <a href="gibanje.html" title="Geografija možnega gibanja">4</a> <a href="vidnost.html" title="Ko postane vidnost ovira">5</a> <a href="dve-geografiji.html" title="Dve geografiji iste pokrajine">6</a> <a href="posredovanje.html" class="on" title="Kako pokrajina posreduje učinke meje">7</a> <a href="telo.html" title="Kaj pomeni gibati se skozi takšno pokrajino?">8</a> <a href="zapisi.html" title="Kako gibanje postane vidno?">9</a> <a href="protikarta.html" title="Kaj nam protikarte omogočajo videti?">10</a></nav></header>
+<main>
+<p class="chap">Poglavje 7</p>
+<h1>Kako pokrajina posreduje učinke meje</h1>
+<p class="q">Ali ista pravila v različnih pokrajinah delujejo enako?</p>
+
+<p>Dve okni, vsako okoli 70 km meje, sta izbrani zato, ker sta si materialno nasprotni. Kostel ob Kolpi je rečna pokrajina z globoko dolino in sklenjenim gozdom na pobočjih; ceste in naselja se stiskajo ob reki. Čičarija je suha kraška planota z odprtimi površinami in cestami po planoti, od koder se vidi daleč.</p>
+
+<p>Ista pravila dajo dva različna izida. V Čičariji izgubi več kot polovico dosega 49 % površine, v Kostelu 20 %. Površina z visokim dosegom se v Čičariji skrči z 29 na 9 %, v Kostelu z 20 na 12 %. Prikrita pot je v Kostelu dražja za 1 do 8 %, v Čičariji do 40 %. V Kostelu pa nastane večji del izgube tam, kamor pravila ne sežejo: pravila zadenejo 17 % površine, 60 % izgube pa nastane drugje. V Čičariji pravila zadenejo 40 % površine, drugje nastane 39 % izgube.</p>
+<figure class="full"><a href="fig/f55_primera_primerjava.svg"><img src="fig/f55_primera_primerjava.svg" alt="Slika 14" loading="lazy"></a><figcaption><b>Slika 14.</b> Kostel in Čičarija, štiri mere za celo okno: površina z visokim dosegom pred in po, površina z izgubo nad polovico, površina, ki jo pravila zadenejo neposredno, in del izgube, ki nastane drugje. Brez položaja. <a href="data/f55_primera_primerjava.csv">Tabela (f55_primera_primerjava.csv)</a>.</figcaption></figure>
+<details class="read"><summary>Kako brati to sliko</summary><dl><dt>Kaj pove o pokrajini</dt><dd>V Kostelu ob Kolpi in v Čičariji ista pravila delujejo različno. V Čičariji polovica površine izgubi več kot polovico dosega, v Kostelu petina. V Kostelu več izgube nastane tam, kamor pravila ne sežejo.</dd><dt>Kaj pomeni</dt><dd>Topografija posreduje učinke meje: odprta planota jih razširi, ozka dolina jih prenese v zaledje.</dd><dt>Lastnost modela ali ugotovitev</dt><dd>Da je izgube nekaj, je lastnost modela. Razlika med krajinama je ugotovitev. Ločitev neposredne in posredne izgube je raziskovalna in ni bila vnaprej registrirana.</dd><dt>Kako brati</dt><dd>Vsak stolpec je ena mera; zgoraj Kostel, spodaj Čičarija. Pri prvi mera pokaže stanje pred in po.</dd><dt>Meje</dt><dd>Dve okni po okoli 70 km meje; množitelji pravil še niso preverjeni s testom občutljivosti.</dd></dl></details>
+<p class="metoda"><a href="tehnicno/analize.html#primera">metoda →</a></p>
+
+<p>Mehanizem je enak kot v izmišljeni kotlini za prelazom. Ob Kolpi je dolina ozko grlo: ceste in naselja v njej prerežejo dostop do celih pobočij, ki jih nobeno pravilo ne zadene. Država v tej pokrajini ne potrebuje veliko prostora, da zapre veliko prostora. Na planoti Čičarije je drugače: izgubo povzroči odprtost sama, ker se veliko površine vidi s cest.</p>
+<figure class="full"><a href="fig/f56_posredni_ucinek.svg"><img src="fig/f56_posredni_ucinek.svg" alt="Slika 15" loading="lazy"></a><figcaption><b>Slika 15.</b> Posredni učinek na izmišljeni pokrajini: kje pravilo zadene mesto (A) in kje nastane izguba drugje, ker je pot do mesta dražja (B).</figcaption></figure>
+<details class="read"><summary>Kako brati to sliko</summary><dl><dt>Kaj pove o pokrajini</dt><dd>V izmišljeni pokrajini pravila zadenejo cesto, naselje in prelaz. Kotlina za prelazom ni zadeta, a izgubi skoraj ves doseg, ker je pot vanjo predraga.</dd><dt>Kaj pomeni</dt><dd>Meja nima le lege, ampak tudi doseg: lokalna omejitev spremeni dostopnost širšega prostora.</dd><dt>Lastnost modela ali ugotovitev</dt><dd>Shema pokaže mehanizem. Koliko ga je pri pravi meji, kaže primerjava Kostela in Čičarije.</dd><dt>Kako brati</dt><dd>Levo rdeče: kje pravilo velja. Desno: izguba zunaj teh mest; šrafirano so mesta, ki jih pravilo zadene.</dd><dt>Meje</dt><dd>Izmišljene vrednosti, ne podatki.</dd></dl></details>
+
+<p>Topografija torej ni le podlaga, na kateri meja stoji. Iste politične pogoje v eni pokrajini razprši, v drugi jih zgosti in prenese daleč od mesta, kjer delujejo. Kostel in Čičarija nista vzorca vseh poti čez mejo; sta dve krajini, v katerih se ista pravila srečajo z drugačnim reliefom. Ločitev neposredne in posredne izgube je raziskovalna, vrednosti pravil še niso preverjene.</p>
+<p class="metoda"><a href="tehnicno/analize.html#razgradnja">razgradnja izgube →</a></p>
+
+<nav class="chapnav"><span><a href="dve-geografiji.html">← 6. Dve geografiji iste pokrajine</a></span><span><a href="telo.html">8. Kaj pomeni gibati se skozi takšno pokrajino? →</a></span></nav>
+</main>
+<footer>Raziskovalni projekt, delovna verzija 10. 12. 2026. Besedila in slike: <a href="https://creativecommons.org/licenses/by/4.0/deed.sl">CC BY 4.0</a>. Podatki tretjih oseb pod njihovimi pogoji, gl. <a href="tehnicno/licence.html">Licence in viri</a>. Pisava IBM Plex (SIL Open Font License 1.1). Spletišče nima sledilnikov in ne nalaga ničesar z drugih strežnikov.  (delovna gradiva, niso potrjena različica).</footer>
+</body>
+</html>

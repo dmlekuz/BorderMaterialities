@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metode in podatki · Materialnost meje</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+</head>
+<body>
+<div class="banner"><b>Delovna verzija 10. 12. 2026. Pilotni atlas: kar so pokazali dva dneva dela z odprtimi spletnimi viri.</b> Stanje laboratorija: commit <code>1f42b88</code>. Vse ugotovitve so začasne.</div>
+<header><a class="site" href="../index.html">Materialnost meje</a>
+<div class="levels"><a href="../index.html">Branje</a> <a href="../tehnicno/index.html" class="on">Tehnični del</a></div>
+<nav><a href="index.html">Pregled</a> <a href="viri.html">Viri</a> <a href="analize.html">Analize</a> <a href="eksperimenti.html">Eksperimenti</a> <a href="metode.html" class="on">Metode</a> <a href="pravila.html">Etika in pravila objave</a> <a href="omejitve.html">Status in omejitve</a> <a href="razkritja.html">Razkritja</a> <a href="licence.html">Licence in viri</a></nav></header>
+<main>
+<h1>Metode in podatki</h1>
+<h2>Obdelava</h2>
+<ul>
+<li>Koordinatni sistem je D96/TM (EPSG:3794). Mejna linija je iz OSM (Geofabrik), stran meje določa poligon Hrvaške iz GISCO.</li>
+<li>Poravnana os: meja, zgoščena na vsakih 100 m in zglajena z drsečim povprečjem 121 točk (12 km). Os meri okoli 396 km; kilometer 0 je v Piranskem zalivu, 400 na tromeji z Madžarsko.</li>
+<li>Odseki: 80 odsekov po 5 km vzdolž osi, v jedru pasu (pas 10 km, zmanjšan za 1 km, samo kopno), obe strani meje.</li>
+<li>Kronika: odstavki policijskih poročil iz štirih virov, odstranjeni podvojeni zapisi in zapisi zgolj kontekstne narave. Kraj je naselje iz besedila, geokodirano v središče naselja (RPE).</li>
+<li>Medijske trditve: stavki iz 1.032 člankov, razvrščeni v vrste dogodkov (postavljena, podaljšana, odstranjena, poškodovana ograja, poginule živali …), umeščeni v naselje ali občino.</li>
+<li>Parcele s služnostjo: parcelne številke iz prilog sklepov vlade (UL RS 38/2022 in prejšnji), poiskane v katastru GURS.</li>
+</ul>
+<h2 id="okvir">Pojmovni okvir</h2>
+<p>Delovni pojmovni okvir projekta je zapisan v <code>THEORY.md</code> v laboratoriju (»Material Cultures of Movement«, 16 razdelkov, stanje 10. 12. 2026). Je delovni dokument, ne dokončana teorija in ne validacija modelov; prebrati ga je mogoče med osnutki. Rezultati na tem spletišču zadevajo razdelke o produkciji različnih mobilnosti, dveh geografijah iste pokrajine in političnih afordancah, razpršenem aparatu, materializiranem pričakovanju gibanja, materialnem metabolizmu države, posmrtnem življenju ograje, produkciji vidnosti, protikartiranju, arheologiji države in epistemologiji raziskave. Materialne kulture življenja v gibanju, krajin reprodukcije življenja in materialnih sledi (od treh krajin je obravnavana le krajina nadzora) in večvrstnih učinkov projekt še ne raziskuje. Seznam teoretskih sogovornikov v okviru je predlog; literatura še ni sistematično preverjena, zato je spletišče ne navaja.</p>
+<h2>Krajinski model</h2>
+<p>Model in vsi parametri so vnaprej registrirani v <code>experiments/landscape/PREREGISTRATION.md</code> z dopolnili 1–12. Opis modela je v <a href="analize.html#krajina">razdelku Analize</a>. Dopolnila, sprejeta po pogledu na rezultate, so v registraciji tako označena; noben množitelj ni prilagojen podatkom o ljudeh.</p>
+<h2>Testi</h2>
+<p>Testi po odsekih (dopolnilo 12, različica 2) so delne Spearmanove korelacije, popravljene za delež reke na meji, s p-vrednostmi iz bločne permutacije vzdolž osi (bloki po štirje odseki, 9.999 permutacij) in Holmovim popravkom čez vse teste. Prva izvedba (dopolnilo 10) je ponovljena brez sprememb in poročana skupaj z novo. Vsi izidi so v <a href="analize.html#testi">razdelku Analize</a> in v tabeli <a href="../data/f37_testi_vsi.csv">f37_testi_vsi.csv</a>.</p>
+<h2>Validacija</h2>
+<p>Kroniko smo preverili na ročno ocenjenih vzorcih (deleži pravilnih zapisov po merilih 95, 91, 88 in 81 %) in s primerjavo s 24-urnimi pregledi policije (popolnost za PU Novo mesto 0,63–0,90). Medijske trditve smo preverili na vzorcih: 35 od 40, 25 od 35 in 10 od 15 pravilnih. Podrobnosti so v <a href="viri.html">razdelku Viri</a>.</p>
+<h2>Reproducibilnost</h2>
+<p>Spletišče sestavi <code>scripts/site/build_site.py</code> iz podatkov v repozitoriju in iz izhodov krajinskega modela, ki jih znova izračunajo skripte v <code>experiments/landscape/</code>. Vse slike so izrisane iz skript; tabele za njimi so v mapi <code>data/</code> spletišča. Podoba slik je določena v <code>style/bm_style.py</code>, podoba strani v <code>scripts/site/style.css</code>. Pravila objave na koncu gradnje samodejno preveri <code>scripts/site/selfcheck.py</code>.</p>
+</main>
+<footer>Raziskovalni projekt, delovna verzija 10. 12. 2026. Besedila in slike: <a href="https://creativecommons.org/licenses/by/4.0/deed.sl">CC BY 4.0</a>. Podatki tretjih oseb pod njihovimi pogoji, gl. <a href="../tehnicno/licence.html">Licence in viri</a>. Pisava IBM Plex (SIL Open Font License 1.1). Spletišče nima sledilnikov in ne nalaga ničesar z drugih strežnikov.  (delovna gradiva, niso potrjena različica).</footer>
+</body>
+</html>

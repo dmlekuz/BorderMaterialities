@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dve geografiji iste pokrajine · Materialnost meje</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body class="atlas">
+<div class="banner"><b>Delovna verzija 10. 12. 2026. Pilotni atlas: kar so pokazali dva dneva dela z odprtimi spletnimi viri.</b> Stanje laboratorija: commit <code>1f42b88</code>. Vse ugotovitve so začasne.</div>
+<header><a class="site" href="index.html">Materialnost meje</a>
+<div class="levels"><a href="index.html" class="on">Branje</a> <a href="tehnicno/index.html">Tehnični del</a></div>
+<nav><a href="index.html">Uvod</a> <a href="nastanek.html" title="Kako nastane meja?">1</a> <a href="material.html" title="Iz česa je narejena meja?">2</a> <a href="pokrajina.html" title="Meja vstopi v pokrajino">3</a> <a href="gibanje.html" title="Geografija možnega gibanja">4</a> <a href="vidnost.html" title="Ko postane vidnost ovira">5</a> <a href="dve-geografiji.html" class="on" title="Dve geografiji iste pokrajine">6</a> <a href="posredovanje.html" title="Kako pokrajina posreduje učinke meje">7</a> <a href="telo.html" title="Kaj pomeni gibati se skozi takšno pokrajino?">8</a> <a href="zapisi.html" title="Kako gibanje postane vidno?">9</a> <a href="protikarta.html" title="Kaj nam protikarte omogočajo videti?">10</a></nav></header>
+<main>
+<p class="chap">Poglavje 6</p>
+<h1>Dve geografiji iste pokrajine</h1>
+<p class="q">Kaj ostane od možnosti gibanja, ko se mora telo skrivati?</p>
+
+<p>Reke, pobočja in ceste so iste. Spremenili so se pogoji, pod katerimi se po njih giblje telo. Na izmišljeni pokrajini se to vidi najprej: kjer cesta in naselje zapreta prelaz, ostane kotlina za njim brez dosega, čeprav je nobeno pravilo ne zadene.</p>
+<figure class="full"><a href="fig/f53_dve_geografiji_shema.svg"><img src="fig/f53_dve_geografiji_shema.svg" alt="Slika 12" loading="lazy"></a><figcaption><b>Slika 12.</b> Dve geografiji na izmišljeni pokrajini: doseg, ko gibanje omejuje relief (A), doseg ob izogibanju zaznavi (B), izguba (C). A in B imata isto lestvico.</figcaption></figure>
+<details class="read"><summary>Kako brati to sliko</summary><dl><dt>Kaj pove o pokrajini</dt><dd>Ista izmišljena pokrajina dvakrat. V drugem primeru se telo izogiba cesti, naselju in temu, kar se s ceste vidi; okolica policijske postaje je zaprta. Doseg upade ob cesti, v prelazu in v vsej kotlini za njim.</dd><dt>Kaj pomeni</dt><dd>Dve geografiji istega prostora: relief je isti, spremenijo se pogoji gibanja.</dd><dt>Lastnost modela ali ugotovitev</dt><dd>Da doseg upade, sledi iz pravil: dodatni stroški ga ne morejo povečati. Ugotovitev pri pravi meji je, kje in koliko upade.</dd><dt>Kako brati</dt><dd>A in B imata isto lestvico, zato se razlika vidi neposredno. C pokaže izgubo od svetle (skoraj nič) do temno rdeče (skoraj vse).</dd><dt>Meje</dt><dd>Shema, ne podatki. Pri pravi meji so pravila iste vrste, a njihove vrednosti so presoje, ki jih je treba še preveriti.</dd></dl></details>
+
+<p>Na pravi meji modelnih površin ne objavljamo na pravih koordinatah. Karta, ki bi natančno pokazala, kje je mogoče iti neopazno, bi bila vodnik za prehod in vodnik za prestrezanje. Spremembo zato kažemo kot porazdelitev. Ko gibanje omejuje le relief, pride do polovice površine pasu vsaj 19 od 10.000 izhodišč. Ko se mora izogibati zaznavi, le 5. Površina, do katere ne pride nihče, zraste z 0,7 na 15 %. Več kot polovico dosega izgubi 58 % površine pasu, manj kot desetino le 17 %.</p>
+<figure class="full"><a href="fig/f54_porazdelitve_dosega.svg"><img src="fig/f54_porazdelitve_dosega.svg" alt="Slika 13" loading="lazy"></a><figcaption><b>Slika 13.</b> Dve geografiji brez koordinat. A: delež površine pasu, do katere pride vsaj dano število izhodišč, v obeh pogojih; zasenčeno je, kar izgine. B: koliko dosega izgubi površina v celem pasu in v dveh oknih, Kostelu in Čičariji. <a href="data/f54_porazdelitev_dosega.csv">Tabela (f54_porazdelitev_dosega.csv)</a>. <a href="data/f54_razredi_izgube.csv">Tabela (f54_razredi_izgube.csv)</a>.</figcaption></figure>
+<details class="read"><summary>Kako brati to sliko</summary><dl><dt>Kaj pove o pokrajini</dt><dd>V celem pasu 10 km na vsako stran meje pride do polovice površine ob omejitvi z reliefom vsaj 19 od 10.000 izhodišč, ob izogibanju zaznavi vsaj 5. Do 15 % površine ob izogibanju zaznavi ne pride nihče.</dd><dt>Kaj pomeni</dt><dd>Ista pokrajina ponudi dve zelo različni količini možnega gibanja.</dd><dt>Lastnost modela ali ugotovitev</dt><dd>Da je druga krivulja povsod nižja, sledi iz pravil modela. Ugotovitev je velikost razlike in to, da se razlikuje po krajini: v Kostelu je izguba manjša kot v Čičariji in v celem pasu.</dd><dt>Kako brati</dt><dd>Levo: koliko površine ima vsaj dani doseg; zasenčeni pas med krivuljama je izguba. Desno: kolikšen del površine izgubi koliko dosega.</dd><dt>Meje</dt><dd>Model splošnega telesa, dnevna vidnost s cest, presojene vrednosti pravil. Ne pove, kje so ljudje hodili.</dd></dl></details>
+<p class="metoda"><a href="tehnicno/analize.html#krajina">metoda →</a></p>
+
+<p>Da doseg upade, ni ugotovitev. Pravila prikrivanja dodajajo stroške in zapirajo prostor, zato ga po konstrukciji ne morejo povečati. Ugotovitev je, koliko ga izgine in kje. Izguba ni enakomerna: tretjina pasu izgubi več kot štiri petine dosega, šestina manj kot desetino. Prostor, ki v drugi geografiji ostane relativno prehoden, ni nova možnost, ampak ostanek prejšnje.</p>
+
+<p>Ali je postavitev ograje sledila tej drugi geografiji, smo preverili s primerjavami po odsekih. Zdržala je le ena od 71 vnaprej določenih primerjav, in še ta tik ob pragu: na slovenski strani je več medijskih poročil o postavljeni ograji v odsekih, kjer prikrivanje doseg najbolj zmanjša. Povezava zadeva cel scenarij prikrivanja, ne le vidnosti s cest, in ne pove ničesar o tem, kje so ljudje hodili.</p>
+<p class="metoda"><a href="tehnicno/analize.html#testi">vseh 71 primerjav →</a></p>
+
+<nav class="chapnav"><span><a href="vidnost.html">← 5. Ko postane vidnost ovira</a></span><span><a href="posredovanje.html">7. Kako pokrajina posreduje učinke meje →</a></span></nav>
+</main>
+<footer>Raziskovalni projekt, delovna verzija 10. 12. 2026. Besedila in slike: <a href="https://creativecommons.org/licenses/by/4.0/deed.sl">CC BY 4.0</a>. Podatki tretjih oseb pod njihovimi pogoji, gl. <a href="tehnicno/licence.html">Licence in viri</a>. Pisava IBM Plex (SIL Open Font License 1.1). Spletišče nima sledilnikov in ne nalaga ničesar z drugih strežnikov.  (delovna gradiva, niso potrjena različica).</footer>
+</body>
+</html>

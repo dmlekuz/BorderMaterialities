@@ -1,0 +1,10 @@
+vir,zbrano_m,objavljeno_m,zbrano_dni,objavljeno_dni,vrsta
+parcele s služnostjo,1,1,365.0,365.0,država
+"meja, prehodi, policija (OSM)",10,10,365.0,365.0,država
+medijske trditve o ograji,3000,5000,1.0,365.0,država
+kronika policijske dejavnosti,2000,5000,1.0,365.0,ljudje
+IOM mrtvi in pogrešani,1000,200000,1.0,365.0,ljudje
+24-urni pregledi policije,40000,40000,1.0,365.0,ljudje
+mesečna policijska statistika,40000,40000,30.0,365.0,ljudje
+krajinski model (rastri),30,5000,,,model
+"primera Kostel, Čičarija",15,30000,,,model

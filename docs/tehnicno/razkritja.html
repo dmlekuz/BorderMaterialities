@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Razkritja · Materialnost meje</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+</head>
+<body>
+<div class="banner"><b>Delovna verzija 10. 12. 2026. Pilotni atlas: kar so pokazali dva dneva dela z odprtimi spletnimi viri.</b> Stanje laboratorija: commit <code>1f42b88</code>. Vse ugotovitve so začasne.</div>
+<header><a class="site" href="../index.html">Materialnost meje</a>
+<div class="levels"><a href="../index.html">Branje</a> <a href="../tehnicno/index.html" class="on">Tehnični del</a></div>
+<nav><a href="index.html">Pregled</a> <a href="viri.html">Viri</a> <a href="analize.html">Analize</a> <a href="eksperimenti.html">Eksperimenti</a> <a href="metode.html">Metode</a> <a href="pravila.html">Etika in pravila objave</a> <a href="omejitve.html">Status in omejitve</a> <a href="razkritja.html" class="on">Razkritja</a> <a href="licence.html">Licence in viri</a></nav></header>
+<main>
+<h1>Razkritja</h1>
+<h2>Branje s policija.si v nasprotju z robots.txt</h2>
+<p>Datoteka robots.txt strežnika www.policija.si vsem samodejnim bralcem prepoveduje vse strani (<code>User-agent: *</code>, <code>Disallow: /</code>; preverjeno 10. 12. 2026). Projekt je imel do 10. 12. 2026 pravilo, da robots.txt spoštuje. Pravilo smo prekršili.</p>
+<ul>
+<li><b>Kaj smo prebrali:</b> javne vire RSS in povezana sporočila policijskih uprav in 24-urne preglede, mesečno statistiko nezakonitih migracij (141 dokumentov) in letna poročila policijskih uprav (156 dokumentov).</li>
+<li><b>Kako:</b> okoli 10.000 zahtevkov 9. in 10. 12. 2026, en zahtevek na 2 s, s splošnim nizom User-Agent, samo javne strani, brez prijave in brez obhoda zaščit.</li>
+<li><b>Kdaj smo opazili:</b> po branju, ne pred njim.</li>
+<li><b>Odločitev vodje projekta (10. 12. 2026):</b> podatke obdržimo in kršitev razkrijemo. Novih zahtevkov na policija.si ne pošiljamo; skripte uporabljajo samo predpomnilnik. Kopije strani ostanejo lokalno in jih ne razširjamo.</li>
+<li><b>Prizadeti izdelki:</b> del kronike (sporočila PU, zlasti leto 2015), 24-urni pregledi in vse, kar izhaja iz njih (primerjava pozornosti tiska, ocene popolnosti kronike), mesečna policijska statistika in omembe v letnih poročilih PU. Na tem spletišču so to slike in tabele v razdelkih <a href="viri.html#policija">Policijska statistika</a> in <a href="viri.html#kronika">Kronika</a>.</li>
+</ul>
+<h2>Sprememba pravila</h2>
+<p>Od 10. 12. 2026 robots.txt za projekt ni več zavezujoč. Zavezujoče ostaja: samo javni viri in evidence, brez uhajanj in tajnega gradiva, brez obhoda plačljivih zidov ali zaščit proti robotom, brez prikrivanja samodejnega branja, počasno branje (najmanj 2 s na zahtevek), zapis stanja robots.txt pri vsakem viru, brez računov in obrazcev.</p>
+</main>
+<footer>Raziskovalni projekt, delovna verzija 10. 12. 2026. Besedila in slike: <a href="https://creativecommons.org/licenses/by/4.0/deed.sl">CC BY 4.0</a>. Podatki tretjih oseb pod njihovimi pogoji, gl. <a href="../tehnicno/licence.html">Licence in viri</a>. Pisava IBM Plex (SIL Open Font License 1.1). Spletišče nima sledilnikov in ne nalaga ničesar z drugih strežnikov.  (delovna gradiva, niso potrjena različica).</footer>
+</body>
+</html>

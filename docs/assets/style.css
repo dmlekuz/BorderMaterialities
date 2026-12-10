@@ -1,0 +1,82 @@
+/* Page style of the site: the one place for the look of the pages (CARTOGRAPHY.md; charts: style/bm_style.py).
+   Palette = bm_style: paper, ink, mineral tones. Type: IBM Plex (SIL OFL 1.1, vendored in assets/fonts). */
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/IBMPlexSans-VF.ttf") format("truetype");font-weight:100 700;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/IBMPlexSans-Italic-VF.ttf") format("truetype");font-weight:100 700;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("fonts/IBMPlexMono-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("fonts/IBMPlexMono-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+:root{--paper:#F5F3ED;--ink:#303030;--muted:#55524C;--line:#CFC9BC;--soft:#ECE8DF;--fence:#782D28;
+--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--text:40rem;--wide:64rem}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6}
+a{color:var(--ink);text-decoration-color:var(--fence);text-underline-offset:.15em} a:hover{color:var(--fence)}
+.banner{border-bottom:1px solid var(--line);padding:.4rem 1.2rem;font-size:13px;color:var(--muted)}
+.banner b{color:var(--fence);font-weight:500}
+header{padding:1.2rem 1.2rem .3rem;max-width:var(--wide);margin:0 auto}
+header .site{font-weight:500;font-size:15px;color:var(--ink);text-decoration:none}
+.levels{display:flex;gap:1.4rem;margin-top:.7rem;font-size:14px;border-bottom:1px solid var(--line)}
+.levels a{text-decoration:none;color:var(--muted);padding:.2rem 0 .35rem}
+.levels a.on{color:var(--ink);border-bottom:2px solid var(--fence);font-weight:500}
+nav{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin-top:.5rem;font-size:13.5px}
+nav a{color:var(--muted);text-decoration:none}
+nav a.on{color:var(--ink);font-weight:500}
+main{max-width:var(--text);margin:0 auto;padding:1.5rem 1.2rem 4rem}
+h1{font-size:1.7rem;font-weight:500;line-height:1.2;margin:.8rem 0 1.2rem}
+h2{font-size:1.22rem;font-weight:500;margin:2.6rem 0 .6rem;border-top:1px solid var(--line);padding-top:1.1rem}
+h3{font-size:1.02rem;font-weight:500;margin:1.8rem 0 .4rem}
+p,li{hyphens:auto}
+figure{margin:2rem calc(50% - min(48vw,var(--wide)/2));padding:0}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:13.5px;line-height:1.5;color:var(--muted);margin:.6rem auto 0;max-width:var(--text);padding:0 1.2rem}
+figcaption b{color:var(--ink);font-weight:500}
+table{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.4;margin:1rem 0}
+th,td{border-bottom:1px solid var(--line);padding:.3rem .4rem;text-align:left;vertical-align:top}
+th{font-weight:500;background:var(--soft)}
+td.n,th.n{text-align:right;font-family:var(--mono);font-size:12.5px}
+.tw{overflow-x:auto}
+.note{background:var(--soft);border-left:3px solid var(--fence);padding:.6rem .9rem;margin:1.2rem 0;font-size:.93rem}
+code{font-family:var(--mono);font-size:.85em;background:var(--soft);padding:0 .2em}
+.toc li{margin:.3rem 0}
+/* level 1: claims, glosses in the margin, links down to level 2 */
+.claim{margin:3rem 0}
+.claim h2{font-size:1.3rem}
+.claim .limit{color:var(--muted);font-size:.95rem}
+.claim b{font-weight:500;color:var(--ink)}
+.down{font-size:13.5px;margin-top:.4rem}
+.down a{text-decoration:none;border-bottom:1px solid var(--fence)}
+.down a::after{content:" →"}
+aside.gloss{font-size:13px;line-height:1.45;color:var(--muted);border-top:1px solid var(--line);padding-top:.3rem;margin:.6rem 0 1rem}
+aside.gloss b{color:var(--ink);font-weight:500}
+@media (min-width:1150px){aside.gloss{float:right;clear:right;width:13rem;margin:0 -15.5rem 1rem 0}}
+/* figure explanations (CARTOGRAPHY.md §8) */
+.read{border-left:2px solid var(--line);padding:.2rem 0 .2rem .9rem;margin:.4rem 0 1.6rem;font-size:14px;line-height:1.5}
+.read .rh{margin:0 0 .3rem;font-weight:500;font-size:13px;color:var(--fence)}
+.read dl{margin:0} .read dt{font-weight:500;margin-top:.35rem} .read dd{margin:0;color:var(--muted)}
+/* map placeholders (maps on hold until their look is agreed) */
+.mapph{border:1px dashed var(--fence);background:var(--soft);padding:1rem 1.1rem;margin:2rem calc(50% - min(48vw,var(--wide)/2));font-size:13.5px;line-height:1.5;min-height:12rem}
+.mapph .tag{font-family:var(--mono);font-size:12px;color:var(--fence);letter-spacing:.04em;text-transform:uppercase}
+.mapph h4{margin:.3rem 0 .7rem;font-size:15px;font-weight:500}
+.mapph dl{margin:0;display:grid;grid-template-columns:11rem 1fr;gap:.3rem 1rem;max-width:52rem}
+.mapph dt{color:var(--muted)} .mapph dd{margin:0}
+footer{border-top:1px solid var(--line);padding:1.2rem;font-size:12.5px;line-height:1.5;color:var(--muted);text-align:center}
+@media (max-width:640px){html{font-size:16px} h1{font-size:1.4rem} figure,.mapph{margin-left:0;margin-right:0} .mapph dl{grid-template-columns:1fr} .mapph dd{margin-bottom:.4rem}}
+
+/* atlas (Level 1, "Materialnost meje"): narrow text column, wide maps, interpretive captions */
+body.atlas{--text:36rem}
+body.atlas main{font-size:17.5px;line-height:1.62}
+body.atlas h1{font-size:1.9rem;font-weight:500;line-height:1.2;margin:.2rem 0 .4rem}
+body.atlas .sub{font-size:1.15rem;color:var(--muted);margin:0 0 2rem}
+body.atlas .chap{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;margin:0}
+body.atlas .q{font-style:italic;color:var(--muted);margin:.2rem 0 1.8rem}
+body.atlas .pilot{font-size:15px;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.7rem 0;margin:1.6rem 0}
+figure.full{margin:2.2rem calc(50% - min(49vw,40rem))}
+body.atlas figcaption{font-size:14px}
+p.metoda{font-family:var(--mono);font-size:12px;text-align:right;margin:-.4rem 0 1.4rem}
+p.metoda a{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--muted)}
+details.read{font-size:14px;line-height:1.5;margin:-.6rem 0 1.6rem;color:var(--muted)}
+details.read summary{cursor:pointer;font-family:var(--mono);font-size:12px}
+details.read dl{margin:.4rem 0 0} details.read dt{font-weight:500;color:var(--ink);margin-top:.35rem} details.read dd{margin:0}
+nav.chapnav{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);margin-top:3rem;padding-top:.8rem;font-size:14px}
+nav.chapnav span:last-child{text-align:right}
+ol.chapters{padding-left:1.4rem} ol.chapters li{margin:.35rem 0}
+@media (max-width:640px){figure.full{margin-left:0;margin-right:0} body.atlas main{font-size:16.5px}}
