@@ -1,6 +1,8 @@
 # BorderMaterialities · Materialnost meje
 
-Pilotni atlas raziskovalnega projekta o materialnosti meje med Slovenijo in Hrvaško: od državne infrastrukture do krajine gibanja. Delovna verzija 10. 12. 2026; prikazuje, kar sta pokazala dva dneva dela z odprtimi spletnimi viri. Vse ugotovitve so začasne.
+Pilotni atlas raziskovalnega projekta o materialnosti meje med Slovenijo in Hrvaško: od državne infrastrukture do krajine gibanja. Delovna verzija 10. 12. 2026, temelji na odprtih virih. Vse ugotovitve so začasne.
+
+**Atlas:** https://dmlekuz.github.io/BorderMaterialities/
 
 - **Branje** (`docs/index.html` in deset poglavij): vizualni raziskovalni esej v desetih vprašanjih, od meje kot črte do režimov vidnosti in protikarte.
 - **Tehnični del** (`docs/tehnicno/`): viri z ločljivostjo zbranih in objavljenih podatkov, metode, krajinski model, testi, omejitve, razkritja, licence.
