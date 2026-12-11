@@ -8,9 +8,9 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 </head>
 <body class="atlas">
-<div class="banner"><b>Delovna verzija 10. 12. 2026. Pilotni atlas, izdelan iz odprtih spletnih virov.</b> Stanje laboratorija: commit <code>873e3c0</code>. Vse ugotovitve so začasne.</div>
+<div class="banner"><b>Delovna verzija 10. 12. 2026. Pilotni atlas, izdelan iz odprtih spletnih virov.</b> Stanje laboratorija: commit <code>b2ed497</code>. Vse ugotovitve so začasne.</div>
 <header><a class="site" href="index.html">Materialnost meje</a>
-<div class="levels"><a href="index.html" class="on">Branje</a> <a href="tehnicno/index.html">Tehnični del</a></div>
+<div class="levels"><a href="index.html" class="on">Besedilo</a> <a href="tehnicno/index.html">Raziskovalni aparat</a></div>
 <nav><a href="index.html">Uvod</a> <a href="nastanek.html" title="Kako nastane meja?">1</a> <a href="material.html" title="Iz česa je narejena meja?">2</a> <a href="pokrajina.html" class="on" title="Meja vstopi v pokrajino">3</a> <a href="gibanje.html" title="Geografija možnega gibanja">4</a> <a href="vidnost.html" title="Ko postane vidnost ovira">5</a> <a href="dve-geografiji.html" title="Dve geografiji iste pokrajine">6</a> <a href="posredovanje.html" title="Kako meja postane del pokrajine">7</a> <a href="telo.html" title="Anatomija gibanja">8</a> <a href="zapisi.html" title="Kako gibanje postane vidno?">9</a> <a href="protikarta.html" title="Kaj nam protikarte omogočajo videti?">10</a></nav></header>
 <main>
 <p class="chap">Poglavje 3</p>
@@ -18,19 +18,22 @@
 <p class="q">V kakšno pokrajino so postavili ograjo?</p>
 
 <p>Pas ob meji ni enovit. Na zahodu je kraški rob s suhimi planotami, kjer voda ponikne. Sledi globoka dolina Kolpe med gozdnatimi pobočji, nato Bela krajina, Gorjanci, polje ob Savi, gričevje ob Sotli in ravnina ob Dravi in Muri. Meja enkrat teče po reki, drugič čez greben ali sredi gozda.</p>
-<figure class="wide"><a href="fig/f48_pas_relief.png"><img src="fig/f48_pas_relief.png" alt="Slika 7" loading="lazy"></a><figcaption><b>Slika 7.</b> Relief in vode ob meji.</figcaption></figure>
+<figure class="full"><a href="fig/f48_pas_relief.png"><img src="fig/f48_pas_relief.png" alt="Slika 7" loading="lazy"></a><figcaption><b>Slika 7.</b> Nadmorska višina v 10-kilometrskem pasu ob meji. Barvni pasovi po 200 m, senčenje poudari relief, trikotniki označujejo najvišje točke pasu. Debela modra črta je meja, ki teče po reki: tako je približno 250 od 660 km meje (Dragonja, Kolpa, Sotla, Drava, Mura). Spodaj višine vzdolž meje: črna črta je meja sama, pasova kažeta razpon višin v pasu na vsaka 2 km. Dolžine so ocena iz prekrivanja meje z rekami v OpenStreetMap. <a href="data/f48_visine_ob_meji.csv">Tabela (f48_visine_ob_meji.csv)</a>.</figcaption></figure>
+
+<p>Relief se pokaže tudi kot naklon. Strma pobočja so v dolini Kolpe, na Gorjancih, v Gorskem kotarju in na kraškem robu; ravnine so ob Muri, Dravi, Savi in v Beli krajini. Naklon je ena od količin, iz katerih model računa ceno hoje.</p>
+<figure class="wide"><a href="fig/f81_pas_nakloni.png"><img src="fig/f81_pas_nakloni.png" alt="Slika 8" loading="lazy"></a><figcaption><b>Slika 8.</b> Naklon terena v pasu ob meji na mreži 90 m, v štirih razredih z deleži pasu. Rdeča, kot drugje v atlasu, pomeni oviro: strmejši teren je za hojo dražji. Na mreži 90 m so nakloni zglajeni; na 1-metrskem lidarju so strmine večje in pogostejše. <a href="data/f81_nakloni.csv">Tabela (f81_nakloni.csv)</a>.</figcaption></figure>
 <p class="metoda"><a href="tehnicno/viri.html#krajina">metoda →</a></p>
 
 <p>Gozd prekriva večji del pasu. Travniki, njive in pašniki se zgostijo na poljih ob rekah, v Beli krajini in na vzhodu. Gozd na teh kartah ni zelen, ker je zelena v atlasu pridržana za možnost gibanja.</p>
-<figure class="wide"><a href="fig/f49_pas_pokrovnost.png"><img src="fig/f49_pas_pokrovnost.png" alt="Slika 8" loading="lazy"></a><figcaption><b>Slika 8.</b> Gozd in odprte površine ob meji.</figcaption></figure>
+<figure class="wide"><a href="fig/f49_pas_pokrovnost.png"><img src="fig/f49_pas_pokrovnost.png" alt="Slika 9" loading="lazy"></a><figcaption><b>Slika 9.</b> Gozd in odprte površine ob meji.</figcaption></figure>
 
 <p>Ceste in naselja so tretji sloj. Na vzhodu in v Beli krajini je mreža lokalnih cest gosta, v dolini Kolpe in v Gorskem kotarju redka.</p>
-<figure class="wide"><a href="fig/f50_pas_ceste.png"><img src="fig/f50_pas_ceste.png" alt="Slika 9" loading="lazy"></a><figcaption><b>Slika 9.</b> Ceste in naselja ob meji.</figcaption></figure>
+<figure class="wide"><a href="fig/f50_pas_ceste.png"><img src="fig/f50_pas_ceste.png" alt="Slika 10" loading="lazy"></a><figcaption><b>Slika 10.</b> Ceste in naselja ob meji.</figcaption></figure>
 
 <p>Relief, voda, gozd in ceste niso le ozadje ograje. Od njih je odvisno, kje je hoja lahka in kje težka, kje je človek na očeh in kje ne, katera dolina povezuje in katera loči. Da bi to razliko lahko opazovali od blizu, atlas odslej spremlja dve pokrajini ob isti meji.</p>
 
 <p>Kostel je pokrajina reke. Kolpa je vrezana globoko v kraški svet, pobočja nad njo so strma in gozdnata, nad njimi se odpira valovita planota. Ceste in naselja ležijo spodaj, ob reki in v stranskih dolinah, kjer je prostor za hišo, njivo in most. Čičarija je kraška planota med Krasom in Istro, z dolgimi pobočji, cestami, ki jo prečkajo po vrhu, in razpršenimi vasmi. Tudi tu prevladuje gozd, a ga je manj kot v Kostelu, več je pašnikov in pozidanih površin.</p>
-<figure class="full"><a href="fig/f76_pokrajini_primerov.png"><img src="fig/f76_pokrajini_primerov.png" alt="Slika 10" loading="lazy"></a><figcaption><b>Slika 10.</b> Kostel (levo) in Čičarija (desno): gozd, travniki in pašniki, naselja, ceste, reke in meja. Pokrovnost ESA WorldCover 2021, relief GEM-15, ceste in reke OSM.</figcaption></figure>
+<figure class="full"><a href="fig/f76_pokrajini_primerov.png"><img src="fig/f76_pokrajini_primerov.png" alt="Slika 11" loading="lazy"></a><figcaption><b>Slika 11.</b> Kostel (levo) in Čičarija (desno): gozd, travniki in pašniki, naselja, ceste, reke in meja. Pokrovnost ESA WorldCover 2021, relief GEM-15, ceste in reke OSM.</figcaption></figure>
 
 <p>Obe pokrajini sta del iste meje, pod istimi zakoni in isto policijo. Ali to pomeni, da je meja v obeh ista?</p>
 

@@ -8,8 +8,8 @@ Pilotni atlas raziskovalnega projekta o materialnosti meje med Slovenijo in Hrva
 
 **Atlas:** https://dmlekuz.github.io/BorderMaterialities/
 
-- **Branje** (`docs/index.html` in deset poglavij): vizualni raziskovalni esej v desetih vprašanjih, od meje kot črte do režimov vidnosti in protikarte.
-- **Tehnični del** (`docs/tehnicno/`): viri z ločljivostjo zbranih in objavljenih podatkov, metode, krajinski model, testi, omejitve, razkritja, licence.
+- **Besedilo** (`docs/index.html` in deset poglavij): vizualni raziskovalni esej v desetih vprašanjih, od meje kot črte do režimov vidnosti in protikarte.
+- **Raziskovalni aparat** (`docs/tehnicno/`): viri z ločljivostjo zbranih in objavljenih podatkov, metode, krajinski model, testi, omejitve, razkritja, licence.
 - `docs/fig/fNN_*` slike, `docs/data/fNN_*.csv` agregirane tabele za slikami, `docs/assets/` slog, pisave in ikona.
 
 Repozitorij vsebuje samo objavljeno spletišče. Podatki o ljudeh so objavljeni le agregirano (odseki ≥ 5 km × leto, celice z 1–2 primeroma zakrite, brez zadnjih šestih mesecev); modelne površine, poti in koridorji na pravih koordinatah niso objavljeni. Spletišče nima sledilnikov in ne nalaga ničesar z drugih strežnikov.
