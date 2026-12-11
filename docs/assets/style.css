@@ -84,3 +84,7 @@ ol.chapters{padding-left:1.4rem} ol.chapters li{margin:.35rem 0}
 body.atlas .kje{font-size:14px;color:var(--muted);margin:-.3rem 0 1rem}
 
 dl.kolofon dt{font-weight:600;margin-top:.6rem}dl.kolofon dd{margin:0 0 .2rem 0}
+
+figcaption .vir{display:block;font-size:12.5px;color:var(--muted);margin-top:.3rem}
+figcaption .vir a{color:var(--muted)}
+body.atlas figcaption b{font-weight:600}

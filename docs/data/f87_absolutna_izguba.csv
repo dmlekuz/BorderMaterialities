@@ -1,0 +1,11 @@
+primer,razred_referencne_dosegljivosti,delez_povrsine,mediana_relativne_izgube,mediana_absolutne_izgube_izhodisc
+Kostel,1–10,0.05,0.0,-0.1
+Kostel,10–50,0.242,0.089,2.8
+Kostel,50–100,0.247,0.141,9.1
+Kostel,100–200,0.262,0.195,28.3
+Kostel,> 200,0.199,0.219,63.1
+Čičarija,1–10,0.026,0.769,3.3
+Čičarija,10–50,0.123,0.773,16.7
+Čičarija,50–100,0.157,0.469,36.1
+Čičarija,100–200,0.401,0.446,65.6
+Čičarija,> 200,0.293,0.482,127.7
