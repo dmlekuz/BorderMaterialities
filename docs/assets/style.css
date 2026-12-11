@@ -82,3 +82,5 @@ ol.chapters{padding-left:1.4rem} ol.chapters li{margin:.35rem 0}
 @media (max-width:640px){figure.full{margin-left:0;margin-right:0} body.atlas main{font-size:16.5px}}
 
 body.atlas .kje{font-size:14px;color:var(--muted);margin:-.3rem 0 1rem}
+
+dl.kolofon dt{font-weight:600;margin-top:.6rem}dl.kolofon dd{margin:0 0 .2rem 0}
