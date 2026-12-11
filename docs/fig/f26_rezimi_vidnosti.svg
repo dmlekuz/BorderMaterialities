@@ -29,7 +29,7 @@ L 225.072 31.8672
 L 225.072 24.49368 
 L 17.496 24.49368 
 z
-" clip-path="url(#p155d028d5e)" style="fill: #303030; stroke: #303030; stroke-linejoin: miter"/>
+" clip-path="url(#pd2339a9e3e)" style="fill: #303030; stroke: #303030; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 241.812 31.8672 
@@ -37,7 +37,7 @@ L 449.388 31.8672
 L 449.388 24.49368 
 L 241.812 24.49368 
 z
-" clip-path="url(#p155d028d5e)" style="fill: #b07d2f; stroke: #b07d2f; stroke-linejoin: miter"/>
+" clip-path="url(#pd2339a9e3e)" style="fill: #b07d2f; stroke: #b07d2f; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 466.128 31.8672 
@@ -45,7 +45,7 @@ L 673.704 31.8672
 L 673.704 24.49368 
 L 466.128 24.49368 
 z
-" clip-path="url(#p155d028d5e)" style="fill: #8c877e; stroke: #8c877e; stroke-linejoin: miter"/>
+" clip-path="url(#pd2339a9e3e)" style="fill: #8c877e; stroke: #8c877e; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- Izpostavljenost -->
@@ -1619,7 +1619,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p155d028d5e">
+  <clipPath id="pd2339a9e3e">
    <rect x="10.8" y="10.8" width="669.6" height="210.672"/>
   </clipPath>
  </defs>
