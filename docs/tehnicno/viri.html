@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 </head>
 <body>
-<div class="banner"><b>Delovna verzija 14. 12. 2026. Pilotni atlas, izdelan iz odprtih spletnih virov.</b> Stanje laboratorija: commit <code>0643166</code>. Vse ugotovitve so začasne.</div>
+<div class="banner"><b>Delovna verzija 14. 12. 2026. Pilotni atlas, izdelan iz odprtih spletnih virov.</b> Stanje laboratorija: commit <code>127f076</code>. Vse ugotovitve so začasne.</div>
 <header><a class="site" href="../index.html">Materialnost meje</a>
 <div class="levels"><a href="../index.html">Besedilo</a> <a href="../tehnicno/index.html" class="on">Raziskovalni aparat</a></div>
 <nav><a href="index.html">Pregled</a> <a href="viri.html" class="on">Viri</a> <a href="analize.html">Analize</a> <a href="eksperimenti.html">Eksperimenti</a> <a href="metode.html">Metode</a> <a href="pravila.html">Etika in pravila objave</a> <a href="omejitve.html">Status in omejitve</a> <a href="razkritja.html">Razkritja</a> <a href="licence.html">Licence in viri</a></nav></header>
@@ -31,6 +31,7 @@
 <tr><td>Hrvaška policijska statistika</td><td>MUP RH, policijske uprave, Vlada RH, Sabor, pravobraniteljica</td><td>nezakoniti prehodi, vrnjeni iz tujine, vračanja, mešane patrulje</td><td>policijska uprava, odsek meje s Slovenijo</td><td>2015–2025</td><td>mup.gov.hr in strani PU brez robots.txt; medium.com blokiral (403)</td></tr>
 <tr><td>Posavski obzornik, tiskani arhiv</td><td>tednik Posavski obzornik (PDF arhiv)</td><td>incidenti kot v kroniki</td><td>naselje (interno), objava: leto</td><td>2015–2019</td><td>ni zapisano</td></tr>
 <tr><td>Krajina</td><td>Google (GEM-15), ESA (WorldCover), OSM, ZGS</td><td>relief, pokrovnost, ceste, vode, gozd</td><td>15–30 m</td><td>2021–2026</td><td>prenosi in WFS; ni zapisano</td></tr>
+<tr><td>Elektrika in signal</td><td>OSM; HAKOM; Telekom Slovenije, Telemach (javni spletni karti); OpenCelliD</td><td>stavbe in javni kraji; napovedana pokritost z mobilnim signalom; bazne postaje</td><td>pokritost 27–175 m (SI), 30 m (HR)</td><td>2024–2026</td><td>HAKOM: javna storitev, pogoji niso zapisani; Telekom: <b>Disallow: /media/</b>, kršeno; Telemach: ni omejitev</td></tr>
 </table></div>
 
 <figure><a href="../fig/f31_pokritost_virov.svg"><img src="../fig/f31_pokritost_virov.svg" alt="Slika 1. Pokritost virov po letih" loading="lazy"></a><figcaption><b>Slika 1. Pokritost virov po letih.</b> Odtenek kaže število zapisov v posameznem letu glede na največje letno število pri posameznem viru; prikazane so štiri logaritemske stopnje. Obdobja, ki jih viri pokrivajo, se razlikujejo, zato njihovih trendov ne moremo neposredno primerjati. Kronika, 24-urni pregledi in IOM so prikazani do 31. 5. 2026; pri kroniki in IOM so leta z enim ali dvema primeroma zakrita. Slika ne prikazuje prostorske razporeditve zapisov.<span class="vir"> <a href="../data/f31_pokritost_virov.csv" title="f31_pokritost_virov.csv">Podatki za sliko (CSV 1)</a> <a href="../data/f31_pokritost_ljudje.csv" title="f31_pokritost_ljudje.csv">Podatki za sliko (CSV 2)</a></span></figcaption></figure>
@@ -202,6 +203,15 @@
 <h2 id="krajina">Krajinski sloji</h2>
 <p>Za krajinski model (<a href="analize.html">razdelek Analize</a>) uporabljamo: digitalni model reliefa Google GEM-15 v1_1 (15 m, pas golih tal je pod gozdom napoved strojnega učenja, ne meritev), pokrovnost ESA WorldCover 2021 (10 m), ceste, reke in vodne površine iz OSM (slovenski in hrvaški izvleček Geofabrik), plasti Zavoda za gozdove (gozdne ceste, krčitve, sestoji) in kataster GURS ob meji. Hansen GFC smo uporabili samo opisno.</p>
 
+<h2 id="telefon">Elektrika in signal</h2>
+<p>Podatki za razdelek »Telefon na poti« (<a href="../telo.html">poglavje 8</a>). Vsi so bili preneseni decembra 2026; slovenski podatki o pokritosti so začasni.</p>
+<dl class="src">
+<dt>Stavbe in javni kraji</dt><dd>OpenStreetMap, izvlečka Geofabrik (Slovenija, Hrvaška), december 2026. Stavbe v oknih obeh primerov; javni kraji v sedmih razredih: trgovina in bencinska črpalka; lokal; nastanitev in koča; javna stavba; cerkev; zavetišče in počivališče; polnilnica ali vtičnica. Licenca ODbL 1.0.</dd>
+<dt>Pokritost, Hrvaška</dt><dd>HAKOM, javne kartografske storitve (ekarta.hakom.hr): karte pokritosti 4G za A1, HT in Telemach, razredi od šibkega do zelo dobrega signala. Rastre smo izvozili prek javne storitve v ločljivosti 30 m in jih prevzorčili na mrežo krajinskega modela; pridobljeno 14. 12. 2026. Pokritost je na državni meji odrezana. Pogoji uporabe niso zapisani; prenos podatkov HAKOM sicer namenja lokalnim skupnostim. Surovih podatkov ne objavljamo.</dd>
+<dt>Pokritost, Slovenija (začasno)</dt><dd>Uradni podatki so pri AKOS, katerega geoportal ne deluje od 26. 11. 2026. Do takrat: (a) Telekom Slovenije, ploščice javne spletne karte pokritosti (LTE, 5G, 2G), povečava 12, približno 27 m; prenesene samodejno 14. 12. 2026 za slovenski del pasu 15 km ob meji. Datoteka <code>robots.txt</code> spletišča telekom.si prepoveduje samodejni dostop do poti <code>/media/</code>, na kateri so ploščice; prepoved smo kršili. (b) Telemach, datoteke KMZ z javne karte pokritosti s stanjem 15. 6. 2026 (LTE, 5G NR, UMTS), približno 175 m. Obe karti ločita le »pokrito« in »ni pokrito«, praga ne navajata. A1 Slovenija karte pokritosti nima več na spletu. Ko bo geoportal AKOS spet dostopen, bomo te podatke zamenjali z uradnimi. Surovih podatkov ne objavljamo.</dd>
+<dt>Bazne postaje (samo za preizkus, ki ni uspel)</dt><dd>OpenCelliD (Unwired Labs), zrcalo na source.coop, posnetek zbirke s 15. 6. 2024; celice v pasu 15 km od meje; lega postaje je povprečje njenih sektorjev, zato je približna. Licenca CC BY-SA 4.0. Uporabljeno le za model neposredne vidnosti, ki se je izkazal za neuporabnega.</dd>
+<dt>Česa nimamo</dt><dd>Dejanskih mest, kjer ljudje polnijo telefone; izmerjene jakosti signala na poteh; podatkov A1 za Slovenijo; uradnih slovenskih podatkov o baznih postajah in pokritosti.</dd>
+</dl>
 <h2>Česa nimamo</h2>
 <p>Pričevanj o vračanjih (BVMN) nimamo: zbirka nima licence, za množično uporabo je potrebno dovoljenje. Lokacij kamer, opazovalnic in napotitve vojske ni v javnih virih; zanje so vložene zahteve po dostopu do informacij javnega značaja. Tudi zavrnitev je ugotovitev: tajnost je del asemblaža.</p>
 </main>

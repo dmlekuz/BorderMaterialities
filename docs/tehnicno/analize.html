@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 </head>
 <body>
-<div class="banner"><b>Delovna verzija 14. 12. 2026. Pilotni atlas, izdelan iz odprtih spletnih virov.</b> Stanje laboratorija: commit <code>0643166</code>. Vse ugotovitve so začasne.</div>
+<div class="banner"><b>Delovna verzija 14. 12. 2026. Pilotni atlas, izdelan iz odprtih spletnih virov.</b> Stanje laboratorija: commit <code>127f076</code>. Vse ugotovitve so začasne.</div>
 <header><a class="site" href="../index.html">Materialnost meje</a>
 <div class="levels"><a href="../index.html">Besedilo</a> <a href="../tehnicno/index.html" class="on">Raziskovalni aparat</a></div>
 <nav><a href="index.html">Pregled</a> <a href="viri.html">Viri</a> <a href="analize.html" class="on">Analize</a> <a href="eksperimenti.html">Eksperimenti</a> <a href="metode.html">Metode</a> <a href="pravila.html">Etika in pravila objave</a> <a href="omejitve.html">Status in omejitve</a> <a href="razkritja.html">Razkritja</a> <a href="licence.html">Licence in viri</a></nav></header>
@@ -142,6 +142,20 @@
 <figure class="wide"><a href="../fig/f74_telo_merilo_kostel.png"><img src="../fig/f74_telo_merilo_kostel.png" alt="Slika 35. Kostel: ista modelirana pot, prikazana glede na razdaljo in kot ekvivalent hoje po ravnem." loading="lazy"></a><figcaption><b>Slika 35. Kostel: ista modelirana pot, prikazana glede na razdaljo in kot ekvivalent hoje po ravnem.</b></figcaption></figure>
 
 
+<h3 id="telefon">Telefon na poti: elektrika in signal</h3>
+<p><b>Potencialna mesta za polnjenje telefona
+Stavbe in javni kraji so iz OpenStreetMap (izvlečka Geofabrik, december 2026). Upoštevamo vse točke modeliranih
+poti, ki so od stavbe ali javnega kraja manj kot 300 m. To je prostorski približek potencialnega dostopa do
+elektrike, ne evidenca mest, kjer je telefon dejansko mogoče napolniti.</b></p>
+<p>Za vsako pot smo izračunali najdaljši neprekinjeni odsek brez takih krajev; vštevamo tudi odsek od izhodišča do prvega kraja in od zadnjega do cilja. Dolžine so v kilometrih hoje po ravnem. V glavnem besedilu so preračunane v ure hoje, ob hitrosti 4 km na uro.</p>
+<p>Izpostavljenost je delež točk poti, vidnih s cest, iz modela vidnosti s cest.</p>
+<p>Primerjava 20 parov poti v Kostelu in 20 v Čičariji je bila predregistrirana. Hipotezo, da so pod pogoji nadzora odseki brez potencialnih mest za polnjenje daljši, podpirajo rezultati v obeh krajinah in pri obeh naborih krajev.</p>
+<p>Prvotna hipoteza o izpostavljenosti je bila zastavljena krožno: poti pod pogoji nadzora so po konstrukciji manj vidne s cest. Zato smo naredili dodatno, nepredregistrirano primerjavo: izpostavljenost ob potencialnih mestih za polnjenje proti izpostavljenosti preostanka iste poti. Ta primerjava pokaže, kako je izpostavljenost razporejena vzdolž poti; ni neodvisen preizkus učinkov nadzora.</p>
+<p><b>Pokritost z mobilnim signalom
+Najprej smo pokritost skušali oceniti z modelom neposredne vidnosti med krajino in baznimi postajami iz zbirke
+OpenCelliD. Model ni uporaben; zgreši velik del ozemlja, ki ga po podatkih operaterjev pokrivajo mobilna omrežja.</b></p>
+<p>Zato uporabljamo napovedi pokritosti: za Hrvaško podatke regulatorja HAKOM, za Slovenijo javni karti pokritosti Telekoma Slovenije in Telemacha. Slovenski podatki so začasni. Preverili oziroma nadomestili jih bomo s podatki o baznih postajah in pokritosti, ko bo spet dostopen geoportal AKOS.</p>
+<p>Skripte: <code>experiments/signal_power/</code> v laboratorijskem repozitoriju (03–05 polnjenje, 09–14 signal, 15 slika izpostavljenosti); predregistracija z dopolnili 1–4 v <code>PREREGISTRATION.md</code>.</p>
 <h3 id="absolutna">Relativna in absolutna izguba (uredniški pregled 2026-12-11)</h3>
 <p>Karte c v triptihih kažejo relativno izgubo, delež referenčne dosegljivosti, ki ga kraj izgubi: 1 − PPF<sub>S-cov</sub>/PPF<sub>S0</sub>. Relativna mera izenači kraje z zelo različno izhodiščno povezanostjo; velik delež izgube na slabo dosegljivem kraju pa pomeni malo izhodišč. Zato ob njej navajamo absolutno izgubo, število izhodišč (od 10.000), ki kraja pod pogoji nadzora ne dosežejo več: (PPF<sub>S0</sub> − PPF<sub>S-cov</sub>) × 10.000. V Kostelu je mediana absolutne izgube 13,2 izhodišča (povprečje 33,5), v Čičariji 55,7 (povprečje 73,8). Po razredih referenčne dosegljivosti: v Čičariji izgubijo najslabše dosegljivi kraji (1–50 izhodišč) relativno največ, okoli tri četrtine, absolutno pa le nekaj izhodišč; v Kostelu je relativna izguba najslabše dosegljivih krajev majhna. Obe meri skupaj kažeta, da je velika relativna izguba v Čičariji razširjena tudi na dobro povezane kraje, kjer pomeni desetine do več kot sto izhodišč. Šrafirani krogi (1 km okoli prehodov in postaj, izključeni iz modela S-cov) zavzamejo 1,6 % okna v Kostelu in 1,5 % v Čičariji.</p>
 <figure class="wide"><a href="../fig/f87_absolutna_izguba.svg"><img src="../fig/f87_absolutna_izguba.svg" alt="Slika 36. Relativna in absolutna izguba dosegljivosti po razredih začetne dosegljivosti v obeh območjih" loading="lazy"></a><figcaption><b>Slika 36. Relativna in absolutna izguba dosegljivosti po razredih začetne dosegljivosti v obeh območjih.</b> Prikazane so mediane brez prostorske lokacije. Vir: experiments/landscape/19_triptych_case.py, loss_decomposition.json.<span class="vir"> <a href="../data/f87_absolutna_izguba.csv" title="f87_absolutna_izguba.csv">Podatki za sliko (CSV)</a></span></figcaption></figure>
