@@ -37,7 +37,7 @@ L 94.841049 87.758726
 L 94.841049 35.8955 
 L 50.699688 35.8955 
 z
-" clip-path="url(#p9b793be84f)" style="fill: #782d28"/>
+" clip-path="url(#p5e09ea6c73)" style="fill: #782d28"/>
    </g>
    <g id="patch_4">
     <path d="M 94.841049 87.758726 
@@ -45,7 +45,7 @@ L 311.891177 87.758726
 L 311.891177 35.8955 
 L 94.841049 35.8955 
 z
-" clip-path="url(#p9b793be84f)" style="fill: #e6e1d6"/>
+" clip-path="url(#p5e09ea6c73)" style="fill: #e6e1d6"/>
    </g>
    <g id="patch_5">
     <path d="M 50.699688 182.0555 
@@ -53,7 +53,7 @@ L 156.221049 182.0555
 L 156.221049 130.192274 
 L 50.699688 130.192274 
 z
-" clip-path="url(#p9b793be84f)" style="fill: #782d28"/>
+" clip-path="url(#p5e09ea6c73)" style="fill: #782d28"/>
    </g>
    <g id="patch_6">
     <path d="M 156.221049 182.0555 
@@ -61,7 +61,7 @@ L 311.891177 182.0555
 L 311.891177 130.192274 
 L 156.221049 130.192274 
 z
-" clip-path="url(#p9b793be84f)" style="fill: #e6e1d6"/>
+" clip-path="url(#p5e09ea6c73)" style="fill: #e6e1d6"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -1108,7 +1108,7 @@ L 560.806666 87.758726
 L 560.806666 35.8955 
 L 403.308198 35.8955 
 z
-" clip-path="url(#p28e6ddef7d)" style="fill: #a52a2a"/>
+" clip-path="url(#peee984c754)" style="fill: #a52a2a"/>
    </g>
    <g id="patch_13">
     <path d="M 560.806666 87.758726 
@@ -1116,7 +1116,7 @@ L 664.499687 87.758726
 L 664.499687 35.8955 
 L 560.806666 35.8955 
 z
-" clip-path="url(#p28e6ddef7d)" style="fill: #e6e1d6"/>
+" clip-path="url(#peee984c754)" style="fill: #e6e1d6"/>
    </g>
    <g id="patch_14">
     <path d="M 403.308198 182.0555 
@@ -1124,7 +1124,7 @@ L 506.217645 182.0555
 L 506.217645 130.192274 
 L 403.308198 130.192274 
 z
-" clip-path="url(#p28e6ddef7d)" style="fill: #a52a2a"/>
+" clip-path="url(#peee984c754)" style="fill: #a52a2a"/>
    </g>
    <g id="patch_15">
     <path d="M 506.217645 182.0555 
@@ -1132,7 +1132,7 @@ L 664.499687 182.0555
 L 664.499687 130.192274 
 L 506.217645 130.192274 
 z
-" clip-path="url(#p28e6ddef7d)" style="fill: #e6e1d6"/>
+" clip-path="url(#peee984c754)" style="fill: #e6e1d6"/>
    </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_4">
@@ -1589,10 +1589,10 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p9b793be84f">
+  <clipPath id="p5e09ea6c73">
    <rect x="50.699688" y="28.5875" width="261.191489" height="160.776"/>
   </clipPath>
-  <clipPath id="p28e6ddef7d">
+  <clipPath id="peee984c754">
    <rect x="403.308198" y="28.5875" width="261.191489" height="160.776"/>
   </clipPath>
  </defs>
